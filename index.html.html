@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SRMCEM Student Portal</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f4f6f8;
+    }
+
+    /* Header */
+    header {
+        background-color: #003366;
+        color: white;
+        padding: 15px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    header img {
+        height: 50px;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 1.5em;
+    }
+
+    /* College Image Banner */
+    .college-image img {
+    width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* Navbar */
+    nav {
+        background-color: #0055a5;
+        padding: 10px 0;
+    }
+    nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+    }
+    nav ul li {
+        margin: 0 15px;
+    }
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav ul li a:hover {
+        text-decoration: underline;
+    }
+
+    /* Main content */
+    .dashboard {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+    .card {
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        text-align: center;
+        transition: 0.3s;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .card h2 {
+        margin-bottom: 10px;
+        color: #003366;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #003366;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Shri Ramswaroop Memorial College of Engineering & Management</h1>
+    <img src="logo.jpg" alt="SRMCEM Logo">
+</header>
+
+<!-- College Image Section -->
+<div class="college-image">
+    <img src="download.jpg" alt="SRMCEM College Campus">
+</div>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Notices</a></li>
+        <li><a href="#">Results</a></li>
+        <li><a href="#">Attendance</a></li>
+        <li><a href="#">Profile</a></li>
+    </ul>
+</nav>
+
+<main class="dashboard">
+    <div class="card">
+        <h2>View Notices</h2>
+        <p>Check latest announcements from the college.</p>
+    </div>
+    <div class="card">
+        <h2>Exam Results</h2>
+        <p>View your semester performance.</p>
+    </div>
+    <div class="card">
+        <h2>Attendance</h2>
+        <p>Check your attendance records.</p>
+    </div>
+    <div class="card">
+        <h2>Profile</h2>
+        <p>View and edit your student details.</p>
+    </div>
+</main>
+
+<footer>
+    &copy; 2025 Shri Ramswaroop Memorial College of Engineering & Management | All Rights Reserved
+</footer>
+
+</body>
+</html>
